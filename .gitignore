@@ -1,2 +1,7 @@
 .claude/
 logo/
+.vercel
+.env
+.env.local
+.env.*.local
+!.env.example
