@@ -1,4 +1,4 @@
-# DistroHub
+# DistroHop
 
 > Personal Linux distribution and desktop environment reviews — 2025–2026
 

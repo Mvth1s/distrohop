@@ -22,7 +22,7 @@ async function animateHero() {
   const introEl  = document.getElementById('hero-intro');
   const cursorEl = document.getElementById('hero-cursor');
 
-  await typewriter(cmdEl, './distrohub.sh --year 2025-2026', 45);
+  await typewriter(cmdEl, './distrohop.sh --year 2025-2026', 45);
   await delay(180);
 
   await typewriter(
