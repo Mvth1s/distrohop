@@ -46,6 +46,7 @@ Pure vanilla — no framework, no build step.
 
 ```
 index.html       page structure
+legal.html       legal notice, privacy & credits
 styles.css       CRT terminal theme + animations
 script.js        rendering + scroll animations + typewriter
 content-data.js  all data (distros, DEs, ASCII art)
