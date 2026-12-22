@@ -22,21 +22,26 @@ async function animateHero() {
   const introEl  = document.getElementById('hero-intro');
   const cursorEl = document.getElementById('hero-cursor');
 
-  await typewriter(cmdEl, './distrohop.sh --year 2025-2026', 45);
+  const command = './distrohop.sh --year 2025-2026';
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    cmdEl.textContent = command;
+    introEl.appendChild(cursorEl);
+    return;
+  }
+
+  // The texts are in the HTML, for visitors and robots without JavaScript
+  const title = titleEl.textContent;
+  const intro = introEl.textContent;
+  titleEl.textContent = '';
+  introEl.textContent = '';
+
+  await typewriter(cmdEl, command, 45);
   await delay(180);
 
-  await typewriter(
-    titleEl,
-    'Linux Distribution & Desktop Environment Reviews',
-    18
-  );
+  await typewriter(titleEl, title, 18);
   await delay(100);
 
-  await typewriter(
-    introEl,
-    'Personal Linux experiences collected across 2025–2026 while testing different distributions and desktop environments.',
-    8
-  );
+  await typewriter(introEl, intro, 8);
 
   // Move cursor to end of intro after animation
   introEl.appendChild(cursorEl);
