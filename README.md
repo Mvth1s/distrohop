@@ -2,7 +2,7 @@
 
 > Personal Linux distribution and desktop environment reviews — 2025–2026
 >
-> **Live Site** : [https://distrohop-mvtos.vercel.app](https://distrohop-mvtos.vercel.app) (mirror: [https://linux-distrohop.vercel.app](https://linux-distrohop.vercel.app))
+> **Live Site** : [https://distrohop-mvtos.vercel.app](https://distrohop-mvtos.vercel.app)
 
 A static single-page site documenting my hands-on experience with various Linux distros and desktop environments, presented in a retro CRT terminal aesthetic.
 

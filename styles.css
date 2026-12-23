@@ -4,9 +4,9 @@
   --bg-bar:   #0e160e;
   --green:    #00cc44;
   --green-b:  #00ff55;
-  --green-d:  #1a6630;
+  --green-d:  #2b9449;
   --amber:    #ffaa00;
-  --muted:    #3d7a4d;
+  --muted:    #4c9360;
   --border:   #1a3a20;
   --text:     #c0e8cc;
 
@@ -488,4 +488,12 @@ tr:last-child td { border-bottom: none; }
   }
 
   .hero { padding: 2rem 0 1.5rem; }
+}
+
+/* ── REDUCED MOTION ── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after, html::after {
+    animation: none !important;
+    transition: none !important;
+  }
 }
